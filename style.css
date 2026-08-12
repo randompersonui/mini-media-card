@@ -1,0 +1,256 @@
+/* =========================================
+   RESET
+========================================= */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+
+/* =========================================
+   VARIABLES
+========================================= */
+
+:root {
+  --bg: #0e0e0e;
+  --card: #171717;
+  --border: #2b2b2b;
+
+  --text: #f2f2ed;
+  --muted: #858582;
+
+  --accent: #c7ff3d;
+
+  --radius: 14px;
+}
+
+
+/* =========================================
+   BASE
+========================================= */
+
+body {
+  min-height: 100vh;
+
+  display: grid;
+  place-items: center;
+
+  padding: 24px;
+
+  background: var(--bg);
+  color: var(--text);
+
+  font-family:
+    Inter,
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+}
+
+
+/* =========================================
+   PAGE
+========================================= */
+
+.page {
+  width: 100%;
+  max-width: 430px;
+}
+
+
+/* =========================================
+   MEDIA CARD
+========================================= */
+
+.media-card {
+  overflow: hidden;
+
+  background: var(--card);
+
+  border: 1px solid var(--border);
+
+  border-radius: var(--radius);
+
+  transition:
+    transform 220ms ease,
+    border-color 220ms ease;
+}
+
+
+.media-card:hover {
+  transform: translateY(-4px);
+
+  border-color: #414141;
+}
+
+
+/* =========================================
+   MEDIA PREVIEW
+========================================= */
+
+.media-preview {
+  position: relative;
+
+  background: #080808;
+}
+
+
+.media-video {
+  display: block;
+
+  width: 100%;
+
+  aspect-ratio: 16 / 10;
+
+  object-fit: cover;
+
+  background: #080808;
+}
+
+
+/* =========================================
+   MEDIA TYPE
+========================================= */
+
+.media-type {
+  position: absolute;
+
+  top: 14px;
+  left: 14px;
+
+  padding: 6px 9px;
+
+  background: rgba(10, 10, 10, 0.75);
+
+  border: 1px solid rgba(255, 255, 255, 0.12);
+
+  border-radius: 999px;
+
+  color: var(--accent);
+
+  font-size: 9px;
+  font-weight: 700;
+
+  letter-spacing: 0.1em;
+
+  text-transform: uppercase;
+
+  backdrop-filter: blur(8px);
+}
+
+
+/* =========================================
+   CONTENT
+========================================= */
+
+.media-content {
+  padding: 18px;
+}
+
+
+/* =========================================
+   META
+========================================= */
+
+.media-meta {
+  display: flex;
+
+  justify-content: space-between;
+
+  margin-bottom: 9px;
+
+  color: var(--muted);
+
+  font-size: 9px;
+
+  font-weight: 700;
+
+  letter-spacing: 0.08em;
+
+  text-transform: uppercase;
+}
+
+
+.media-meta span:first-child {
+  color: var(--accent);
+}
+
+
+/* =========================================
+   TITLE
+========================================= */
+
+.media-content h1 {
+  font-size: 25px;
+
+  line-height: 1;
+
+  letter-spacing: -0.045em;
+}
+
+
+/* =========================================
+   ARTIST
+========================================= */
+
+.artist {
+  margin-top: 5px;
+
+  color: var(--muted);
+
+  font-size: 13px;
+}
+
+
+/* =========================================
+   DESCRIPTION
+========================================= */
+
+.description {
+  margin-top: 14px;
+
+  color: var(--muted);
+
+  font-size: 12px;
+
+  line-height: 1.6;
+}
+
+
+/* =========================================
+   AUDIO
+========================================= */
+
+.audio-player {
+  width: 100%;
+
+  margin-top: 18px;
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+
+  body {
+    padding: 16px;
+  }
+
+  .media-content {
+    padding: 16px;
+  }
+
+  .media-content h1 {
+    font-size: 22px;
+  }
+
+}

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Mini Media Card — ALAI</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <main class="page">
+
+    <article class="media-card">
+
+      <!-- Media Preview -->
+      <div class="media-preview">
+
+        <video
+          class="media-video"
+          controls
+          muted
+          preload="metadata"
+          poster="assets/images/karuppu.jpg"
+        >
+          <source
+            src="assets/video/karuppu.mp4"
+            type="video/mp4"
+          />
+
+          Your browser does not support HTML5 video.
+        </video>
+
+        <span class="media-type">
+          Cinema
+        </span>
+
+      </div>
+
+
+      <!-- Card Content -->
+      <div class="media-content">
+
+        <div class="media-meta">
+          <span>01</span>
+          <span>03:42</span>
+        </div>
+
+        <h1>
+          Karuppu
+        </h1>
+
+        <p class="artist">
+          God Mode
+        </p>
+
+        <p class="description">
+          A contemporary Tamil visual built around
+          rhythm, atmosphere and movement.
+        </p>
+
+
+        <!-- Audio -->
+        <audio
+          class="audio-player"
+          controls
+          preload="none"
+        >
+          <source
+            src="assets/audio/karuppu.mp3"
+            type="audio/mpeg"
+          />
+
+          Your browser does not support HTML5 audio.
+        </audio>
+
+      </div>
+
+    </article>
+
+  </main>
+
+</body>
+</html>
